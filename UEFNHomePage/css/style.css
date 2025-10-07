@@ -1,0 +1,448 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Mochiy+Pop+One&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Zen+Kurenaido&display=swap');
+/* すべてのページに適用される設定 */
+
+
+html{
+    font-size: 16px;
+    /* font-family: "Bebas Neue", sans-serif; */
+    font-family: "Noto Sans", sans-serif;
+    font-family: "Bebas Neue", sans-serif;
+    /* font-family: "Zen Kurenaido", sans-serif; */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+body{
+    margin: 0;
+    /* background-image: url(../images/logo.svg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center; */
+    
+}
+
+body.fade{
+    display: none;
+}
+
+p,li,td{
+    line-height: 1.7;
+}
+
+a:link{
+    color: #F07d34;
+    text-decoration: none;
+}
+
+a:visited{
+    color: #F07d34;
+    text-decoration: none;
+}
+
+a:hover{
+    color: #f07d34;
+    text-decoration: underline;
+}
+
+a:active{
+    color: #F07d34;
+    text-decoration: underline;
+}
+
+
+
+/* すべてのページに適用　-　ヘッダー */
+.start {
+	background: #FFF;
+	position: fixed;
+	top: 0;
+	left: 0;
+	height: 100%;
+	width: 100%;
+	z-index: 9000;
+}
+.start p {
+	position: fixed;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	display: none;
+	z-index: 9999;
+	width: 100%;
+    margin: 0;
+}
+
+
+.logo {
+    font-family: "Mochiy Pop One", sans-serif;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #111111;
+    color: #FFFFFF;
+    text-align: center;
+    text-shadow: 2px 2px #000000;
+    
+    
+}
+    
+.logoimg{
+    background-image: url(../images/header.jpg);
+    background-size: cover;
+}
+
+
+.nav ul{
+    margin: 30px 0 0 0;
+    padding: 0px;
+    /* list-style-type: "🐋"; */
+    list-style-type: none;
+
+    /* display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr; */
+
+
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+
+}
+
+.nav a:link{
+    color: #8adae8;
+}
+
+.nav a:visited{
+    color: #8adae8;
+}
+
+.nav a:hover{
+    text-decoration: none;
+}
+
+.nav a:active{
+    text-decoration: none;
+}
+
+
+
+.menuback1{
+    background-image: url("../images/icon/gafu.png");
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+
+.menuback2{
+    background-image: url("../images/icon/pinkbear.png");
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+
+.menuback3{
+    background-image: url("../images/icon/peely.png");
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+
+.menuback4{
+    background-image: url("../images/icon/kit.png");
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+
+.menuhover{
+    color :red;
+    opacity: 0.5;
+    text-shadow: 2px 2px #000000;
+    /* background-size: 100px; */
+    
+}
+
+/* .header{
+    padding-top: 10px;
+    background-image: url(../images/stripe.png);
+    background-repeat: repeat-x;
+} */
+
+/* .underhead{
+    padding-top: 10px;
+    background-image: url(../images/stripe.png);
+    background-repeat: repeat-x;
+} */
+
+
+/* .hidden{
+    background-image: url(../images/gotop.svg);
+} */
+
+/* すべてのページに適用　-　ヒーロー */
+
+.hero {
+    padding: 137px 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: #F0F0F0;
+    text-align: center;
+
+}
+
+.hero.index {
+    padding: 287px 0;
+    /* background-image: url(../images/hero-top.jpg); */
+    /* background-image: url(../../kadai/images/boso2.png); */
+}
+
+.hero.games {
+    background-image: url(../images/hero-games.jpg);
+}
+
+.hero.portfolio {
+    background-image: url(../images/hero-portfolio.jpg);
+}
+
+.hero.contact{
+    background-image: url(../images/hero-contact.jpg);
+}
+
+/* .hero.hero.result{
+    background-image: url(../images/hero-contact.jpg);
+} */
+
+
+
+
+/* すべてのページに適用　-　メイン */
+main{
+    margin: 30px auto 30px auto;
+    max-width: 1000px;
+}
+
+main h2{
+    margin: 60px 0 20px 0;
+    border-bottom: 2px solid #253958;
+    padding: 0 0 5px 0;
+    color: #253958;
+    font-size: 1.3rem;
+}
+
+header h2 {
+    margin: 20px 0 20px 0;
+    border-bottom: 2px solid #253958;
+    padding: 0 0 5px 0;
+    color: #253958;
+    font-size: 1.3rem;
+}
+
+main strong{
+    font-size: 1.3rem;
+    /* white-space: nowrap; */
+    
+}
+
+main .caution{
+    text-align: center;
+}
+
+.topnewsimg{
+    max-width: 200px;
+    text-align: center;
+}
+
+
+/* すべてのページペに適用　-　フッター */
+
+.copy{
+    margin-top: 20px;
+    margin-bottom: 0px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color: #111111;
+    color: #FFFFFF;
+    text-align: center;
+    
+}
+
+.gotop{
+    margin: 0 20px;
+    
+    text-align: left;
+
+    display:flex;
+    justify-content: center;
+    
+}
+
+
+.gotop1{
+    margin: 0 20px;
+    text-align: right;
+    background-image: url(../images/icon/gafu.png);
+    background-repeat: no-repeat;
+    background-size: 50px;    
+}
+.gotop2{
+    margin: 0 20px;
+    text-align: right;
+    background-image: url(../images/icon/peely.png);
+    background-repeat: no-repeat;
+    background-size: 50px;    
+}
+.gotop3{
+    margin: 0 20px;
+    text-align: right;
+    background-image: url(../images/icon/pinkbear.png);
+    background-repeat: no-repeat;
+    background-size: 50px;    
+}
+.gotop4{
+    margin: 0 20px;
+    text-align: right;
+    background-image: url(../images/icon/kit.png);
+    background-repeat: no-repeat;
+    background-size: 50px;    
+}
+
+
+/* 個別のスタイル */
+/* index.html */
+.while{
+    text-align: center;
+}
+.shop-info {
+    border-collapse: collapse;
+}
+.shop-info th, .shop-info td{
+    border: 1px solid #DBDBDB;
+    padding: 20px;
+}
+
+.shop-info th{
+    width: 112px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.hero.index{
+    background-image: url(../images/hero-portfolio.png);
+    
+}
+
+
+/* menu.html */
+.battles{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    
+    /* display: flex;
+    justify-content: center;
+    gap: 0px; */
+    
+}
+
+/* .battle img:hover {
+  transform: scale(1.1); 
+  transition-duration: 0.3s; 
+  opacity: 0.5;
+} */
+
+.fadein-element {
+    opacity: 0;
+    transform: translateY(20px); /* 初期状態を下方向へ移動 */
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out; /* フェードインと位置調整のアニメーション */
+}
+
+.fadein-element.is-active {
+    opacity: 1;
+    transform: translateY(0); /* 元の位置に戻す */
+}
+
+/* result.html */
+
+.hero.result{
+    background-image: url(../images/hero-contact.jpg);
+    background-size: 100%;
+}
+
+/* contact.html */
+form{
+    margin: 0 auto;
+    max-width: 640px;
+}
+
+input[type="text"],textarea{
+    padding: 6px;
+    width: 100%;
+    font-size: 1rem;
+}
+
+textarea{
+    height: 140px;
+}
+
+.submit{
+    text-align: center;
+    
+}
+
+input[type="submit"]{
+    border: none;
+    padding: 20px;
+    width: 200px;
+    background-color: #253958;
+    color: #F0F0F0;
+    font-size: 1rem;    
+    border-radius: 15px ;
+}
+
+
+
+.titlenone,.textnone{
+    color:red;
+}
+/* モバイル対応 */
+
+@media(max-width: 767px){
+    .nav ul{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    main{
+        padding: 0 4%;
+    }
+
+    /* index.html */
+    .hero.index{
+        padding: 20vh 0;
+    }
+
+    /* games.html */
+    .battles{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* portfolio.html */
+
+    .portfolios{
+        grid-template-columns: 1fr 1fr;
+    }
+    
+
+}

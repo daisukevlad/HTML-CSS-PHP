@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <title>お問い合わせ|フォートナイトクリエイティブマップ製作所</title>
+</head>
+
+<body id="top" class="fade">
+    <!-- ヘッダー -->
+    <header class="header">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <div class="logo logoimg">
+        フォートナイトクリエイティブマップ製作所
+        </div>
+            <div class="underhead">
+                
+            </div>
+
+        <nav class="nav"><!-- ナビゲーションはnavを使用 -->
+            <ul class="navs">
+                
+                <strong><li><div class="menuback"><a href="indexmain.html#top" class="target">ホーム</a></div></li></strong>
+                <strong><li><div class="menuback"><a href="indexmain.html#news" class="target">お知らせ</a></div></li></strong>  
+                <strong><li><div class="menuback"><a href="games.html" class="target">個人製作ゲーム一覧</a></div></li></strong> 
+                <strong><li><div class="menuback"><a href="portfolio.html" class="target">過去のご依頼作品</a></div></li></strong>
+                <strong><li><div class="menuback"><a href="contact.html" class="target">お問い合わせ</a></div></li></strong> 
+                  
+            </ul>
+        </nav>
+
+    
+
+    </header>
+    <!-- ヘッダーここまで -->
+    <h1 class="hero contact">お問い合わせ</h1>
+    
+    <!-- メイン -->
+    <main>
+        <form action="result.html" method="get">
+            <p>
+                <label for="kind">お問い合わせの種類</label><br>
+                <select name="kind" id="kind">
+                    <option value="ご依頼">ご依頼、相談</option>
+                    <option value="バグ、不具合報告">バグ、不具合報告</option>
+                    <option value="その他">その他</option>
+                </select>
+            </p>
+            <p>
+                初めての問い合わせですか？<br>
+                <label><input type="radio" name="first" value="yes" checked>はい</label><br>
+                <label><input type="radio" name="first" value="no">いいえ</label><br>
+            </p>
+            <p>
+                当人をお知りになったきっかけは？<br>
+                <label><input type="checkbox" name="how" value="friend">知り合いの紹介で</label><br>
+                <label><input type="checkbox" name="how" value="magazine">SNS,WEBサイト等を見て</label><br>
+                
+            </p>
+            <p>
+                お問い合わせの件名<br>
+                <label><input class="contacttitle" type="text" name="subject" placeholder="タイトル"></label>
+            </p>
+            <p class="titlenone"></p>
+            <p>
+                お問い合わせの内容<br>
+                <label><textarea class="contacttext" name="message"></textarea></label>
+            </p>
+            <p class="textnone"></p>
+            
+            <p class="submit">
+                <input type="submit" value="送信">
+            </p>
+
+        </form>
+    </main>
+    <!-- メインここまで -->
+    <!-- フッター -->
+    <footer>
+        <div class="gotop">
+            <a href="#top"><img src="images/gotop.png" width="50" height="50"  alt="ページトップへ戻る"></a>
+        </div>
+
+        <p class="copy">&copy;だいすけ</p>
+    </footer>
+    <!-- フッターここまで -->
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="js/javascript.js"></script>
+    
+
+
+
+</body>
+</html>
